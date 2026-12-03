@@ -51,7 +51,7 @@ A streamlined URL shortener focused on simplicity, clean presentation, and effor
 
 An interactive logistics training platform inspired by container transportation workflows, order management, and dispatch operations.
 
-[View Live Project ↗](https://DXMAN-45.github.io/HutchFlow/)
+[View Live Project ↗]([https://DXMAN-45.github.io/HutchFlow](https://hutchflow.vercel.app/))
 
 ---
 
