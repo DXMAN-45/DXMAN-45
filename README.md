@@ -88,10 +88,7 @@ A modern password manager project built around privacy, simplicity, and a straig
 
 ## GitHub Activity
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=DXMAN-45&show_icons=true&hide_border=true&bg_color=F7F5F0&title_color=806744&icon_color=9C835B&text_color=343434" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DXMAN-45&layout=compact&hide_border=true&bg_color=F7F5F0&title_color=806744&text_color=343434" alt="Most used languages" />
-</p>
+
 
 <p align="center">
   <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=DXMAN-45&hide_border=true&background=F7F5F0&ring=9C835B&fire=9C835B&currStreakLabel=806744&sideLabels=806744&currStreakNum=343434&sideNums=343434&dates=777777" alt="Contribution streak" />
